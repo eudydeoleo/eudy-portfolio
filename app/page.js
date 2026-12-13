@@ -1,3 +1,4 @@
+import { labs } from "../data/labs";
 import Menu from "./Menu";
 import { contactos } from "../data/content";
 
@@ -32,7 +33,7 @@ export default function Home() {
           </div>
         </div>
         <div className="franja">
-          <ul>{["Linux", "Redes", "AWS", "Python"].map((t) => <li key={t}>{t}</li>)}</ul>
+          <ul>{labs.map((l) => <li key={l.id}><a href={`/laboratorios/${l.id}`}>{l.nombre} <span aria-hidden="true">→</span></a></li>)}</ul>
         </div>
       </div>
 
@@ -46,7 +47,12 @@ export default function Home() {
           <h2>Laboratorios</h2>
           <div>
             <p className="texto">Espacio dedicado a la práctica, experimentación y desarrollo de proyectos enfocados en ciberseguridad.</p>
-            <p className="proximo">Próximamente: laboratorios y proyectos prácticos.</p>
+            <a href="/laboratorios/redes" className="destacado">
+              <span className="estado">En preparación</span>
+              <strong>Primer laboratorio: redes</strong>
+              <span>{labs[0].objetivos.join(" · ")}</span>
+              <b>Ver el plan →</b>
+            </a>
           </div>
         </section>
 
