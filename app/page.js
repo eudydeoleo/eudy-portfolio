@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import {
   FaArrowRight,
   FaCloud,
@@ -11,7 +11,6 @@ import {
   FaShieldAlt,
 } from "react-icons/fa";
 import {
-  SiAmazonaws,
   SiDocker,
   SiGit,
   SiLinux,
@@ -20,65 +19,61 @@ import {
 } from "react-icons/si";
 
 const focusAreas = [
-  {
-    icon: <FaCloud />,
-    title: "Cloud & virtualización",
-    description: "Fundamentos de infraestructura cloud, servicios, recursos y entornos virtualizados.",
-  },
+  { icon: <FaCloud />, name: "AWS", level: "En formaciÃ³n" },
   {
     icon: <FaShieldAlt />,
     title: "Cloud Security",
-    description: "Protección de identidades, configuraciones, cargas de trabajo y recursos en la nube.",
+    description: "ProtecciÃ³n de identidades, configuraciones, cargas de trabajo y recursos en la nube.",
   },
   {
     icon: <FaLock />,
     title: "Seguridad de infraestructura",
-    description: "Principios de hardening, control de acceso, gestión de riesgos y buenas prácticas.",
+    description: "Principios de hardening, control de acceso, gestiÃ³n de riesgos y buenas prÃ¡cticas.",
   },
 ];
 
 const technologies = [
   { icon: <SiLinux />, name: "Linux", level: "Fundamentos" },
-  { icon: <SiAmazonaws />, name: "AWS", level: "En formación" },
+  { icon: <FaCloud />, name: "AWS", level: "En formaciÃ³n" },
   { icon: <FaNetworkWired />, name: "Networking", level: "Fundamentos" },
   { icon: <SiDocker />, name: "Docker", level: "En aprendizaje" },
   { icon: <SiGit />, name: "Git", level: "Herramienta" },
   { icon: <SiPython />, name: "Python", level: "Complementario" },
   { icon: <SiWireshark />, name: "Wireshark", level: "En aprendizaje" },
-  { icon: <FaServer />, name: "Virtualización", level: "En formación" },
+  { icon: <FaServer />, name: "VirtualizaciÃ³n", level: "En formaciÃ³n" },
 ];
 
 const labs = [
   {
     number: "01",
-    title: "CILABOX · Home lab",
-    category: "Virtualización e infraestructura",
+    title: "CILABOX Â· Home lab",
+    category: "VirtualizaciÃ³n e infraestructura",
     description:
-      "Laboratorio personal en planificación para practicar virtualización, administración de sistemas y fundamentos de seguridad de infraestructura.",
-    status: "En preparación",
+      "Laboratorio personal en planificaciÃ³n para practicar virtualizaciÃ³n, administraciÃ³n de sistemas y fundamentos de seguridad de infraestructura.",
+    status: "En preparaciÃ³n",
   },
   {
     number: "02",
     title: "Linux Security Lab",
-    category: "Linux · Hardening",
+    category: "Linux Â· Hardening",
     description:
-      "Ruta práctica para fortalecer sistemas Linux, trabajar con permisos, servicios, registros y controles básicos de seguridad.",
-    status: "En preparación",
+      "Ruta prÃ¡ctica para fortalecer sistemas Linux, trabajar con permisos, servicios, registros y controles bÃ¡sicos de seguridad.",
+    status: "En preparaciÃ³n",
   },
   {
     number: "03",
     title: "Cloud Security Foundations",
-    category: "AWS · Seguridad cloud",
+    category: "AWS Â· Seguridad cloud",
     description:
-      "Prácticas progresivas sobre identidad y acceso, configuración segura de recursos y principios de protección en entornos cloud.",
-    status: "En preparación",
+      "PrÃ¡cticas progresivas sobre identidad y acceso, configuraciÃ³n segura de recursos y principios de protecciÃ³n en entornos cloud.",
+    status: "En preparaciÃ³n",
   },
 ];
 
 export default function Home() {
   return (
     <main>
-      <nav className="navbar" aria-label="Navegación principal">
+      <nav className="navbar" aria-label="NavegaciÃ³n principal">
         <a className="brand" href="#inicio" aria-label="Eudy De Oleo, inicio">
           <span className="brand-mark">ED</span>
           <span className="brand-name">EUDY DE OLEO</span>
@@ -87,7 +82,7 @@ export default function Home() {
         <div className="menu">
           <a href="#perfil">Perfil</a>
           <a href="#enfoque">Enfoque</a>
-          <a href="#tecnologias">Tecnologías</a>
+          <a href="#tecnologias">TecnologÃ­as</a>
           <a href="#laboratorios">Laboratorios</a>
           <a href="#contacto" className="nav-contact">Contacto <FaArrowRight /></a>
         </div>
@@ -101,8 +96,8 @@ export default function Home() {
           <h2>Cloud Security <span className="muted-separator">/</span> Seguridad en la nube</h2>
           <p className="hero-description">
             Enfocado en desarrollar una carrera en seguridad de infraestructura cloud.
-            Estoy construyendo una base sólida en Linux, redes, virtualización y servicios
-            en la nube para avanzar hacia la protección de entornos cloud.
+            Estoy construyendo una base sÃ³lida en Linux, redes, virtualizaciÃ³n y servicios
+            en la nube para avanzar hacia la protecciÃ³n de entornos cloud.
           </p>
 
           <div className="hero-actions">
@@ -136,9 +131,9 @@ export default function Home() {
           </div>
           <div className="floating-label">
             <span className="floating-icon"><FaShieldAlt /></span>
-            <span><strong>Cloud Security</strong><small>Learning · Building · Securing</small></span>
+            <span><strong>Cloud Security</strong><small>Learning Â· Building Â· Securing</small></span>
           </div>
-          <div className="visual-caption">SANTO DOMINGO, REPÚBLICA DOMINICANA</div>
+          <div className="visual-caption">SANTO DOMINGO, REPÃšBLICA DOMINICANA</div>
         </div>
       </section>
 
@@ -149,23 +144,23 @@ export default function Home() {
         </div>
         <div className="profile-copy">
           <p>
-            Cuento con experiencia en soporte técnico y telecomunicaciones, un entorno
-            que me ha permitido desarrollar disciplina, resolución de problemas y contacto
-            directo con infraestructura tecnológica.
+            Cuento con experiencia en soporte tÃ©cnico y telecomunicaciones, un entorno
+            que me ha permitido desarrollar disciplina, resoluciÃ³n de problemas y contacto
+            directo con infraestructura tecnolÃ³gica.
           </p>
           <p>
-            Mi siguiente etapa profesional está orientada a computación en la nube y
+            Mi siguiente etapa profesional estÃ¡ orientada a computaciÃ³n en la nube y
             ciberseguridad. Mi objetivo es especializarme en proteger infraestructuras,
             identidades, servicios y cargas de trabajo alojadas en la nube.
           </p>
-          <div className="profile-note"><FaGraduationCap /> Formación continua, práctica de laboratorio y aprendizaje progresivo.</div>
+          <div className="profile-note"><FaGraduationCap /> FormaciÃ³n continua, prÃ¡ctica de laboratorio y aprendizaje progresivo.</div>
         </div>
       </section>
 
       <section id="enfoque" className="section-block">
         <div className="section-topline">
-          <span className="section-index">02 / ÁREAS DE ENFOQUE</span>
-          <span className="section-aside">MI DIRECCIÓN PROFESIONAL</span>
+          <span className="section-index">02 / ÃREAS DE ENFOQUE</span>
+          <span className="section-aside">MI DIRECCIÃ“N PROFESIONAL</span>
         </div>
         <div className="focus-grid">
           {focusAreas.map((item, index) => (
@@ -181,12 +176,12 @@ export default function Home() {
 
       <section id="tecnologias" className="section-block tech-section">
         <div className="section-topline">
-          <span className="section-index">03 / BASE TECNOLÓGICA</span>
-          <span className="section-aside">TECNOLOGÍAS Y CONOCIMIENTOS EN DESARROLLO</span>
+          <span className="section-index">03 / BASE TECNOLÃ“GICA</span>
+          <span className="section-aside">TECNOLOGÃAS Y CONOCIMIENTOS EN DESARROLLO</span>
         </div>
         <div className="section-heading compact-heading">
           <h2>Los fundamentos<br /><span>que estoy fortaleciendo.</span></h2>
-          <p>Una base técnica que conecta sistemas, infraestructura y seguridad cloud.</p>
+          <p>Una base tÃ©cnica que conecta sistemas, infraestructura y seguridad cloud.</p>
         </div>
         <div className="tech-grid">
           {technologies.map((tech) => (
@@ -202,12 +197,12 @@ export default function Home() {
 
       <section id="laboratorios" className="section-block labs-section">
         <div className="section-topline">
-          <span className="section-index">04 / PRÁCTICA</span>
+          <span className="section-index">04 / PRÃCTICA</span>
           <span className="section-aside">APRENDER HACIENDO</span>
         </div>
         <div className="section-heading compact-heading">
-          <h2>Laboratorios y<br /><span>proyectos en construcción.</span></h2>
-          <p>Espacios de práctica que documentaré a medida que avance y complete cada laboratorio.</p>
+          <h2>Laboratorios y<br /><span>proyectos en construcciÃ³n.</span></h2>
+          <p>Espacios de prÃ¡ctica que documentarÃ© a medida que avance y complete cada laboratorio.</p>
         </div>
         <div className="lab-grid">
           {labs.map((lab) => (
@@ -216,7 +211,7 @@ export default function Home() {
               <p className="lab-category">{lab.category}</p>
               <h3>{lab.title}</h3>
               <p className="lab-description">{lab.description}</p>
-              <div className="lab-footer"><span>DOCUMENTACIÓN PRÓXIMAMENTE</span><FaArrowRight /></div>
+              <div className="lab-footer"><span>DOCUMENTACIÃ“N PRÃ“XIMAMENTE</span><FaArrowRight /></div>
             </article>
           ))}
         </div>
@@ -224,34 +219,35 @@ export default function Home() {
 
       <section className="roadmap section-block">
         <div className="section-topline">
-          <span className="section-index">05 / DIRECCIÓN</span>
+          <span className="section-index">05 / DIRECCIÃ“N</span>
           <span className="section-aside">RUTA DE DESARROLLO</span>
         </div>
-        <h2>De los fundamentos<br /><span>a la especialización.</span></h2>
+        <h2>De los fundamentos<br /><span>a la especializaciÃ³n.</span></h2>
         <div className="roadmap-list">
-          <div className="roadmap-item"><span>01</span><div><h3>Fundamentos técnicos</h3><p>Linux, redes, sistemas y virtualización.</p></div><small>BASE</small></div>
-          <div className="roadmap-item"><span>02</span><div><h3>Computación en la nube</h3><p>Servicios cloud, arquitectura y administración de recursos.</p></div><small>FORMACIÓN</small></div>
-          <div className="roadmap-item"><span>03</span><div><h3>Cloud Security</h3><p>Identidad, controles de seguridad, protección y cumplimiento.</p></div><small>ESPECIALIZACIÓN</small></div>
-          <div className="roadmap-item"><span>04</span><div><h3>DevSecOps</h3><p>Integración progresiva de seguridad en procesos y despliegues.</p></div><small>PROYECCIÓN</small></div>
+          <div className="roadmap-item"><span>01</span><div><h3>Fundamentos tÃ©cnicos</h3><p>Linux, redes, sistemas y virtualizaciÃ³n.</p></div><small>BASE</small></div>
+          <div className="roadmap-item"><span>02</span><div><h3>ComputaciÃ³n en la nube</h3><p>Servicios cloud, arquitectura y administraciÃ³n de recursos.</p></div><small>FORMACIÃ“N</small></div>
+          <div className="roadmap-item"><span>03</span><div><h3>Cloud Security</h3><p>Identidad, controles de seguridad, protecciÃ³n y cumplimiento.</p></div><small>ESPECIALIZACIÃ“N</small></div>
+          <div className="roadmap-item"><span>04</span><div><h3>DevSecOps</h3><p>IntegraciÃ³n progresiva de seguridad en procesos y despliegues.</p></div><small>PROYECCIÃ“N</small></div>
         </div>
       </section>
 
       <footer id="contacto" className="footer">
         <div className="footer-main">
-          <span className="section-index">¿HABLAMOS?</span>
+          <span className="section-index">Â¿HABLAMOS?</span>
           <h2>La seguridad cloud<br /><span>empieza con buenos fundamentos.</span></h2>
           <a className="button button-primary" href="mailto:eudydeoleo@icloud.com">eudydeoleo@icloud.com <FaArrowRight /></a>
         </div>
         <div className="footer-bottom">
           <a className="brand" href="#inicio"><span className="brand-mark">ED</span><span className="brand-name">EUDY DE OLEO</span></a>
-          <span>Cloud Security · República Dominicana</span>
+          <span>Cloud Security Â· RepÃºblica Dominicana</span>
           <div className="footer-socials">
             <a href="https://github.com/eudydeoleo" target="_blank" rel="noreferrer" aria-label="GitHub"><FaGithub /></a>
             <a href="https://www.instagram.com/eudydo/" target="_blank" rel="noreferrer" aria-label="Instagram"><FaInstagram /></a>
           </div>
-          <span>© {new Date().getFullYear()} Eudy De Oleo</span>
+          <span>Â© {new Date().getFullYear()} Eudy De Oleo</span>
         </div>
       </footer>
     </main>
   );
 }
+
